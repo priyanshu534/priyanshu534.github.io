@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Priyanshu – Software Developer</title>
+<meta name="claude:search" content="A personal portfolio website for a software developer. Visitors read a short introduction, open project entries to see details and tech stacks, browse skills, and find contact links. Clean, typographic layout with light and dark themes. Similar to a developer resume site or personal homepage.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#EEF1F4; --surface:#FFFFFF; --ink:#14213D; --muted:#4A5873; --line:#C9D1DA; --accent:#2D5BFF; --accent-ink:#FFFFFF;
+  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0F1626;--surface:#172037;--ink:#E8EDF7;--muted:#9AA7C2;--line:#2A3858;--accent:#7C9BFF;--accent-ink:#0F1626}
+}
+:root[data-theme="dark"]{--bg:#0F1626;--surface:#172037;--ink:#E8EDF7;--muted:#9AA7C2;--line:#2A3858;--accent:#7C9BFF;--accent-ink:#0F1626}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.125rem;line-height:1.65}
+a{color:var(--accent)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1.5rem;justify-content:flex-end;padding:1.25rem 0;font-family:var(--head);font-weight:500}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink)}
+.hero{padding:4rem 0 3rem}
+.hero h1{font-family:var(--head);font-weight:800;font-size:clamp(3rem,13vw,6.5rem);line-height:.95;letter-spacing:-.03em;margin:0 0 1.5rem}
+.hero p{max-width:34em;color:var(--muted);margin:0 0 1.75rem}
+.btn{display:inline-block;font-family:var(--head);font-weight:700;background:var(--accent);color:var(--accent-ink);padding:.75rem 1.4rem;border-radius:999px;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}
+h2{font-family:var(--head);font-weight:700;font-size:1.75rem;margin:0 0 1.25rem;letter-spacing:-.01em}
+section{padding:2.5rem 0;border-top:1px solid var(--line)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:.75rem}
+summary{cursor:pointer;list-style:none;padding:1rem 1.25rem;font-family:var(--head);font-weight:700;font-size:1.2rem;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:1.5rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+.detail{padding:0 1.25rem 1.25rem;color:var(--muted)}
+.detail p{margin:0 0 .75rem}
+.stack{font-family:var(--head);font-size:.95rem;color:var(--ink)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem}
+.skills h3{font-family:var(--head);font-size:1.05rem;margin:0 0 .4rem}
+.skills p{margin:0;color:var(--muted)}
+footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted)}
+footer ul{list-style:none;padding:0;margin:1rem 0 0;display:flex;flex-wrap:wrap;gap:1.25rem;font-family:var(--head);font-weight:500}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+
+  <header class="hero">
+    <h1>Priyanshu</h1>
+    <p>I’m a software developer who builds fast, reliable web apps and the backend services behind them. I care about clear code, good tests, and software people enjoy using.</p>
+    <a class="btn" href="#contact">Get in touch</a>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <details open>
+      <summary>Taskboard</summary>
+      <div class="detail">
+        <p>A real-time kanban app for small teams, with live updates, drag-and-drop cards, and email reminders.</p>
+        <p class="stack">React · Node.js · PostgreSQL · WebSockets</p>
+        <p><a href="https://github.com/">View on GitHub</a></p>
+      </div>
+    </details>
+    <details>
+      <summary>Pricewatch</summary>
+      <div class="detail">
+        <p>A service that tracks product prices across stores and sends an alert when a price drops below your target.</p>
+        <p class="stack">Python · FastAPI · Redis · Docker</p>
+        <p><a href="https://github.com/">View on GitHub</a></p>
+      </div>
+    </details>
+    <details>
+      <summary>Notes CLI</summary>
+      <div class="detail">
+        <p>A command-line notes tool with full-text search and sync to a plain Markdown folder.</p>
+        <p class="stack">Go · SQLite</p>
+        <p><a href="https://github.com/">View on GitHub</a></p>
+      </div>
+    </details>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Languages</h3><p>JavaScript, TypeScript, Python, Go, SQL</p></div>
+      <div><h3>Web</h3><p>React, Next.js, Node.js, REST and GraphQL APIs</p></div>
+      <div><h3>Tools</h3><p>Git, GitHub Actions, Docker, PostgreSQL, Linux</p></div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p>Have a project or a role in mind? Send me a message and I’ll reply within a couple of days.</p>
+    <ul>
+      <li><a href="mailto:you@example.com">you@example.com</a></li>
+      <li><a href="https://github.com/">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+    </ul>
+  </footer>
+</div>
+</body>
+</html>
